@@ -1,0 +1,10 @@
+{
+    "name": "Unityea211461ac653d726e86.Comunityvectorgraphics.Editor",
+    "references": [
+      "Unityea211461ac653d726e86.Comunityvectorgraphics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Unityea211461ac653d726e86.Comunityvectorgraphics.Editor.Tests",
+    "references": [
+        "Unityea211461ac653d726e86.Comunityvectorgraphics.Editor",
+        "Unityea211461ac653d726e86.Comunityvectorgraphics"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

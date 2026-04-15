@@ -1,0 +1,11 @@
+{
+    "name": "Unityea211461ac653d726e86.Comunityvectorgraphics.Tests",
+    "references": [
+        "Unityea211461ac653d726e86.Comunityvectorgraphics"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}
